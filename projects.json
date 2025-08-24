@@ -1,0 +1,510 @@
+[
+    {
+        "id": "arrows",
+        "title": "Arrows",
+        "subtitle": "Intelligent matching for true compatibility",
+        "category": "design",
+        "year": "2025",
+        "tags": [
+            "UIUX"
+        ],
+        "shortDescription": "Arrows is a platform that reimagines online dating by connecting singles through intelligent blind matchmaking – powered by AI or a human matchmaker. The project focused on elevating the platform’s UI/UX, with key improvements including redesigned dashboards, an enhanced calendar, and streamlined booking flows to create a more seamless and engaging user experience.",
+        "thumbnail": "images/arrows-thumb.png",
+        "requestAction": "https://arrows.com/",
+        "requestActionText": "[Visit site]",
+        "requestActionType": "external",
+        "images": []
+    },
+    {
+        "id": "arcade",
+        "title": "Arcade",
+        "subtitle": "Where generative AI meets handcrafted reality",
+        "category": "design",
+        "year": "2024",
+        "tags": [
+            "UIUX"
+        ],
+        "shortDescription": "Arcade is a pioneer in the AI-to-product marketplace, bridging the gap between digital imagination and artisanal craftsmanship. The project focused on elevating both the buyer and maker experience through strategic UX enhancements. A key area of impact was the Maker Portal, where artisans manage orders, messaging, and logistics.",
+        "thumbnail": "images/arcade-thumb.png",
+        "requestAction": "https://www.arcade.ai/",
+        "requestActionText": "[Visit site]",
+        "requestActionType": "external",
+        "images": []
+    },
+    {
+        "id": "filbur",
+        "title": "Filbur",
+        "subtitle": "Trusted in pools, lost in pixels",
+        "category": "design",
+        "year": "2024",
+        "tags": [
+            "UIUX",
+            "Design System"
+        ],
+        "shortDescription": "Filbur is a trusted manufacturer of pool and spa filters, known for quality since 2013. The project centered on a complete digital overhaul, transforming an outdated website into a clean, intuitive platform that better reflects the brand’s reliability and scale.",
+        "longDescription": "Filbur Manufacturing is a leading U.S.-based provider of high-performance pool and spa filters, trusted since 2013 for quality and reliability. Despite its strong reputation in the clean water solutions space, the brand’s digital presence lagged behind; resulting in a website that felt outdated, visually unrefined, and difficult to navigate. The gap between product excellence and digital experience created a mismatch that needed to be addressed.",
+        "thumbnail": "images/filbur-thumb.mp4",
+        "requestAction": "https://www.filbur.com",
+        "requestActionText": "[Visit site]",
+        "requestActionType": "external",
+        "images": []
+    },
+    {
+        "id": "colorspot",
+        "title": "ColorSpot",
+        "subtitle": "AI-powered color generator for creative minds",
+        "category": "design",
+        "year": "2024",
+        "tags": [
+            "UIUX"
+        ],
+        "shortDescription": "An AI-powered color generator tool that blends creative intuition with algorithmic precision. ColorSpot helps designers and color enthusiasts generate palettes through prompts, moods, and images – making the art of color selection feel smarter, faster, and more expressive.",
+        "longDescription": "ColorSpot is an AI-driven tool for designers, artists, and color explorers to generate palettes through prompts, moods, or images. It combines the precision of technology with the fluidity of creative intuition – making color discovery smarter, faster, and more expressive.",
+        "thumbnail": "images/colorspot-thumb.mp4",
+        "requestAction": "https://www.colorspot.app/generate-color",
+        "requestActionTarget": "_blank",
+        "images": []
+    },
+    {
+        "id": "team-talk",
+        "title": "TeamTalk",
+        "subtitle": "Conversations that build connection between coworkers",
+        "category": "design",
+        "year": "2023",
+        "tags": [
+            "UIUX",
+            "Design System",
+            "Research",
+            "Branding"
+        ],
+        "shortDescription": "TeamTalk is a digital platform that helps remote teams build deeper connections through curated conversation prompts, sparking empathy and trust across departments in a friendly, structured way.",
+        "longDescription": "TeamTalk is an online platform designed to rebuild team connection in the modern workplace. As remote work grew, spontaneous conversations disappeared. TeamTalk set out to bring them back in a meaningful, intentional way. \n \n Research revealed the emotional gap created by digital workspaces. While tools like Zoom and Slack enable productivity, they fall short in fostering real human connection. Inspired by physical card games often used in team-building, TeamTalk translated these interactions into a structured digital experience built around curated prompts. \n \n The platform guides teams through warm-up icebreakers, thoughtful question cards, and open floor dialogue. A built-in video feature supports face-to-face interaction, creating space for vulnerability and trust. For HR leaders and team managers, engagement analytics offer insight into participation and connection. \n \n The visual identity was designed from the ground up to balance professionalism with playfulness, creating a sense of comfort while maintaining clarity and purpose. \n \n During internal testing, teams reported stronger bonds, richer conversations, and a refreshing break from transactional meetings. As a result, TeamTalk became more than a tool—it became a shared ritual for connection.",
+        "thumbnail": "images/team-talk-thumb.mp4",
+        "requestAction": "mailto:kyth.work@gmail.com?subject=Request%20for%20Case%20Study",
+        "requestActionText": "[Request case study]",
+        "requestActionType": "mailto",
+        "images": []
+    },
+    {
+        "id": "polaraud",
+        "title": "Polaraud",
+        "subtitle": "Voice journaling made accessible",
+        "category": "design",
+        "year": "2023",
+        "tags": [
+            "UIUX",
+            "Design System",
+            "Research",
+            "Branding"
+        ],
+        "shortDescription": "Polaraud is a voice-first journaling app designed for accessibility and ease. Built with visually impaired users in mind, it transforms reflection into a social, sound-driven experience.",
+        "longDescription": "Polaraud is a voice-based journaling platform designed to make self-expression more inclusive. While traditional diary apps rely on text, Polaraud centers on voice – offering a seamless way to speak, reflect, and connect without needing to type. \n \n The concept began with a simple challenge: make journaling accessible to users with visual impairments while keeping the experience engaging for everyone. Research revealed shared struggles with existing tools, from screen fatigue to the pressure of writing. The solution was a calm, voice-led space supported by daily prompts and optional sharing with close circles. \n \n Built around three core principles: expression, wellness, and connection. Polaraud pairs minimalist design with thoughtful sound cues to guide users through each interaction. Accessibility was prioritized at every layer, from high-contrast visuals and alt text to screen reader compatibility and spatially intuitive navigation. \n \n User testing confirmed the value of a voice-first approach. Visually impaired participants found it intuitive and empowering. Sighted users appreciated the relaxed tone and flexible structure. More than a tool for journaling, Polaraud became a space for thoughtful expression that speaks to everyone.",
+        "thumbnail": "images/polar-thumb.mp4",
+        "requestAction": "https://www.polaraud.io",
+        "requestActionText": "[Visit site]",
+        "requestActionType": "external",
+        "images": []
+    },
+    {
+        "id": "classranked",
+        "title": "ClassRanked",
+        "subtitle": "Stepping up to the institutional stage",
+        "category": "design",
+        "year": "2023",
+        "tags": [
+            "Branding",
+            "Research"
+        ],
+        "shortDescription": "ClassRanked provides enterprise software for course evaluations, survey management, and data insights. Originally a student course review tool, it grew into a trusted platform for universities and faculty. The challenge: evolve its visual identity to convey trust, innovation, and credibility while preserving its student-focused roots.",
+        "thumbnail": "images/classranked-thumb.png",
+        "requestAction": "https://medium.com/p/593b6ec01a44",
+        "requestActionText": "[Read case study]",
+        "requestActionType": "external",
+        "images": []
+    },
+    {
+        "id": "jala",
+        "title": "Jala",
+        "subtitle": "Rebuilding the backbone of Jala",
+        "category": "design",
+        "year": "2020 - 2022",
+        "tags": [
+            "UIUX",
+            "Design System",
+            "Research"
+        ],
+        "shortDescription": "Jala is a translation platform built for growth, combining machine and human translation with key upgrades to payments, design systems, and internal tools for a more seamless and user-friendly experience.",
+        "longDescription": "Jala is a translation marketplace that combines machine and human translation to make global communication more accessible. As the platform scaled, it reached a critical inflection point: translators needed a built-in payment system to ensure fair compensation, internal teams needed a consistent design foundation, and admin tools that supported their workflows. \n \n To meet these needs, three major systems were rebuilt from the ground up: a streamlined payment flow was implemented to attract professional translators; a unified design system was created for the internal team to reduce design debt and accelerate development; and the admin portal was redesigned to minimize errors and enhance clarity. \n \n Each piece strengthened Jala’s foundation and ensured it could grow while staying true to its core mission: human-powered translation made efficient through tech.",
+        "thumbnail": "images/jala-thumb.mp4",
+        "images": [
+            {
+                "src": "images/jala-1.mp4",
+                "caption": "↳ Newly implemented payment system",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/jala-2.mp4",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/jala-3.png",
+                "caption": "↳ Improved design system for Jala",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/jala-4.mp4",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/jala-5.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/jala-6.mp4",
+                "caption": "↳ Redesigned Jala admin portal",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    {
+        "id": "supertales",
+        "title": "SuperTales",
+        "subtitle": "Unlocking the joy of reading",
+        "category": "design",
+        "year": "2022",
+        "tags": [
+            "UIUX",
+            "Design System",
+            "Research"
+        ],
+        "shortDescription": "SuperTales reimagines children’s digital reading through an interactive, culturally grounded experience that nurtures curiosity, language, and local storytelling.",
+        "longDescription": "SuperTales is a collaborative initiative between digital storytelling studio Tusitala and language-tech platform Jala, supported by Singapore’s National Arts Council. The project seeks to transform how young children engage with literature, bridging cultural storytelling and digital play. \n \n While adult readers in Singapore enjoy advanced digital reading services such as NLB’s integration with apps like Libby, the children’s reading experience has lagged behind. The project aims to fill that gap by designing an immersive reading experience for children aged 3–8, using playful discovery and multilingual storytelling. \n \n The interactive reader app blends educational goals with joyful design: avatar-based onboarding, semi-open world navigation, embedded language switching, and comprehension games integrated directly into stories. The result is an intuitive space where children explore at their own pace, guided by curiosity and narrative, not hard-coded instructions. \n \n Prototype testing with families showed strong engagement and satisfaction from both children and parents. The experience proved that a thoughtful fusion of storytelling, design, and local culture can reignite children’s love for reading while honoring Singapore’s linguistic and literary heritage.",
+        "thumbnail": "images/supertales-thumb.webp",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/supertales-1.webp",
+                "caption": "↳ Wireframes for the app",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/supertales-2.mp4",
+                "caption": "↳ Onboarding experience",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/supertales-3.mp4",
+                "caption": "↳ Reader app experience",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    {
+        "id": "pantriful",
+        "title": "Pantriful",
+        "subtitle": "Tackling Food Insecurity",
+        "category": "design",
+        "year": "2020",
+        "tags": [
+            "UIUX",
+            "Design System",
+            "Branding"
+        ],
+        "shortDescription": "Pantriful is a mobile app that promotes community food-sharing through a dignified, user-friendly interface designed to reduce food waste and support those facing food insecurity.",
+        "longDescription": "Pantriful is a mobile platform that transforms how communities share surplus food. In Singapore, over 350,000 residents face food insecurity while edible food continues to be discarded at scale. The project aims to close that gap by building a respectful, sustainable digital ecosystem for sharing groceries. \n \n The app reimagines food redistribution through vibrant design and accessible navigation. Whether you’re offering or seeking groceries, the experience is quick, intuitive, and rooted in dignity. With a focus on simplicity and visual warmth, Pantriful fosters peer-to-peer sharing to empower communities to reduce waste, share resources, and reconnect around a shared table.",
+        "thumbnail": "images/pantriful-thumb.mp4",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/pantriful-1.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/pantriful-2.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/pantriful-3.avif",
+                "caption": "phew",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/pantriful-4.avif",
+                "caption": "altssss",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/pantriful-5.avif",
+                "caption": "alt text 3",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    {
+        "id": "coursera",
+        "title": "Coursera",
+        "subtitle": "Optimising digital classroom experience",
+        "category": "design",
+        "year": "2023",
+        "tags": [
+            "UIUX",
+            "Design System",
+            "Illustration"
+        ],
+        "shortDescription": "Coursera is Massive Open Online Course (MOOCs) founded in 2012 to make learning accessible to everyone. The project aim to enrich the experience of a distance learning and establishing a strong online community of learners from all walks of life.",
+        "longDescription": "Coursera has been one of the most mainstream Massive Open Online Courses (MOOCs) platform favoured by adult learners for its accessible learning structure and affiliation with reputable universities. The flexible and asynchronous learning style allows learners to complete the coursework at their own pace regardless of the geographical location.\n   Despite its merits, Coursera faces a high retention rate from its platform users. Learners scramble to stay committed and complete their coursework as they struggle to find time between establishing their professional careers and educational pursuits. Moreover, distance learning does not actively demand accountability and which affects the learners' intrinsic motivation.\n \n The redesign of Coursera aims to increase the learners' engagement with the platform and accommodate the needs of busy individuals by reconstructing the learning content into a bite-sized mobile-friendly format. The update also features the integration of short and pop up communication channels to encourage social interaction among peers and mentors to nurture a collective knowledge.",
+        "thumbnail": "images/coursera-thumb.webp",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/coursera-1.png",
+                "caption": "SafeSpace wireframes",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/coursera-2.png",
+                "caption": "UI screens for SafeSpace",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/coursera-3.png",
+                "caption": "X",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/coursera-4.mp4",
+                "caption": "Redesigned curriculum page",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/coursera-5.mp4",
+                "caption": "Integrated chat feature",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/coursera-6.mp4",
+                "caption": "Study groups and tutor check-in notifications",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    {
+        "id": "generis",
+        "title": "Generis",
+        "subtitle": "Neue Typeface",
+        "category": "experiment",
+        "year": "2018",
+        "tags": [
+            "Type Design"
+        ],
+        "shortDescription": "A hybrid typeface where geometric rationalism meets gothic ornamentation to reconcile tension between two conflicting letterforms.",
+        "longDescription": "Generis is a type experiment that blends the geometry of Futura with the ornate strokes of Kleist-Fraktur to form a unified visual language. Born from two culturally and politically divergent traditions—Latin sans-serif and German blackletter. The project blends the rigidity of blackletter with the clarity of modernist shapes, crafting a typeface that balances order with expressive detail. \n \n The result is a functional yet evocative hybrid, equally suited to headlines and quiet reflection.",
+        "thumbnail": "images/generis-thumb.mp4",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/generis-1.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/generis-2.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/generis-3.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/generis-4.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/generis-5.webp",
+                "caption": "↳ Full set of glyphs",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/generis-6.webp",
+                "caption": "↳ Type specimen booklet",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/generis-7.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/generis-8.webp",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    {
+        "id": "compound-interest",
+        "title": "Compound Interest",
+        "subtitle": "Overcoming economic instability ",
+        "category": "experiment",
+        "year": "2019",
+        "tags": [
+            "Experience Design",
+            "Branding",
+            "Packaging",
+            "Illustration"
+        ],
+        "shortDescription": "Compound Interest is an alternative educational program that equips youths from marginalised families with financial literacy through a self-directed, community-rooted learning system.",
+        "longDescription": "Compound Interest is a financial literacy initiative designed to empower young people from marginalised backgrounds. Unlike traditional top-down financial education, this program adopts a non-hierarchical, self-stacking model—allowing learners to choose and build their own curriculum based on their needs and interests. \n \n Financial instability is a daily source of anxiety for lower-income households, and many public interventions fail to offer lasting solutions. Compound Interest was created to address this systemic gap, not with temporary relief, but with long-term, self-sustaining change. \n \n Educational kits—featuring custom exercise books, printed tools, and interactive materials—form the heart of the program. These kits are distributed through multiple platforms and designed to meet learners where they are. Knowledge acquired is not only retained but also returned to the community through cycles of reflection, sharing, and mentorship. \n \n By rooting financial empowerment in community growth, Compound Interest redefines success as something that’s not just individual but communal, cyclical, and transformative.",
+        "thumbnail": "images/compound-interest-thumb.webp",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/compound-interest-1.webp",
+                "caption": "↳ Exercise booklet promoting financial literacy through interactive activities",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/compound-interest-2.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/compound-interest-3.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/compound-interest-4.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/compound-interest-5.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/compound-interest-6.webp",
+                "caption": "↳ The package featuring printed financial literacy resources, which will be distributed to the participants.",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/compound-interest-7.webp",
+                "caption": "↳ A deck of cards designed to assist in navigating and making decisions in financial matters.",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    
+    {
+        "id": "sorry-for-your-loss",
+        "title": "Sorry for Your Loss",
+        "subtitle": "Space as a cure",
+        "category": "experiment",
+        "year": "2019",
+        "tags": [
+            "Spatial Design",
+            "Branding",
+            "Type Design"
+        ],
+        "shortDescription": "Sorry for your loss is a design-led exhibition that memorializes disappearing native languages. Each edition invites visitors to reconnect with forgotten tongues through interactive, sensory storytelling.",
+        "longDescription": "Sorry for Your Loss is a conceptual exhibition exploring the global loss of native languages. As globalization and migration accelerate, smaller tongues are rapidly disappearing — with only 4% of the world’s 6,000+ languages used by most people today. \n \n The initiative reframes language attrition as a quiet but devastating grief. Each edition focuses on a different indigenous or endangered language and transforms that loss into a space of remembrance. The current edition centers on Burmese, a native language spoken in Myanmar. \n \n The exhibition invites visitors to emotionally and physically engage with language through design — from visual poems to tactile sculptures and responsive digital installations. These experiences bypass traditional instruction, instead creating space for memory, curiosity, and reconnection. \n \n By turning cultural disappearance into an interactive journey, Sorry for Your Loss becomes both a memorial and a call to preserve what language holds: identity, intimacy, and ancestral wisdom.",
+        "thumbnail": "images/loss-thumb.webp",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/loss-1.webp",
+                "caption": "↳ Branding for the exhibition",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/loss-2.webp",
+                "caption": "↳ Poster design with tactile typography",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/loss-3.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/loss-4.mp4",
+                "caption": "↳ Puzzle word game that invites visitors to reconstruct the language.",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/loss-5.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/loss-6.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/loss-7.mp4",
+                "caption": "↳ Generative typography that responds user interaction.",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    {
+        "id": "hidden-cost",
+        "title": "The Hidden Cost",
+        "subtitle": "Visualising Plastic Waste",
+        "category": "experiment",
+        "year": "2018",
+        "tags": [
+            "Packaging Design",
+            "Branding",
+            "Type Design"
+        ],
+        "shortDescription": "The Hidden Cost aims to explose the true environmental cost of convenience culture through graphic, thought-provoking reimaginings.",
+        "longDescription": "The Hidden Cost is a design project that confronts our culture of plastic consumption by subverting one of its most recognizable symbols: the plastic bag. While these bags promise affordability and convenience, they carry a hidden toll, one paid by ecosystems, wildlife, and future generations.\n \n Instead of treating them as disposable, the project transforms plastic bags into visual reminders. Through bold graphic redesigns and critical messaging, each bag becomes a canvas that challenges the viewer to rethink casual consumption and confront the damage these objects leave behind. \n \n This speculative approach blurs the line between product and provocation, proposing that everyday objects can be re-engineered to resist, educate, and advocate. The Hidden Cost turns passive waste into active communication, asking us to consider: what if the things we throw away could speak?",
+        "thumbnail": "images/hidden-cost-thumb.webp",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/hidden-cost-1.mp4",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/hidden-cost-2.mp4",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/hidden-cost-3.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/hidden-cost-4.webp",
+                "ratio": "1fr"
+            },
+            {
+                "src": "images/hidden-cost-5.avif",
+                "ratio": "2fr"
+            }
+        ]
+    },
+    {
+        "id": "garden-of-words",
+        "title": "Garden of Words",
+        "subtitle": "Found Typography",
+        "category": "experiment",
+        "year": "2018",
+        "tags": [
+            "Type Design"
+        ],
+        "shortDescription": "A typographic exploration rooted in nature, Garden of Words assembles an alphabet from organic forms found in the wild, preserved through scanning and digital curation.",
+        "longDescription": "What if alphabets weren’t designed but discovered? Garden of Words is a found typography project that invites viewers to see language not as a construct but as something that already exists in the world around us. \n \n Through careful foraging, alphabetical shapes were identified in leaves, stems, stones, and barks, unshaped by human hands but recognizable in form. \n \n Each “letter” was preserved in its natural state and then conserved digitally through high-resolution scanning. The result is a quiet, contemplative typographic system shaped by chance, decay, and the environment itself.",
+        "thumbnail": "images/garden-thumb.webp",
+        "requestAction": "",
+        "images": [
+            {
+                "src": "images/garden-1.webp",
+                "caption": "↳ The alphabets",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/garden-2.webp",
+                "ratio": "2fr"
+            },
+            {
+                "src": "images/garden-3.webp",
+                "caption": "↳ The poster featuring full set of alphabets",
+                "ratio": "2fr"
+            }
+        ]
+    }
+]
