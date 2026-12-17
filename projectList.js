@@ -41,6 +41,8 @@ function renderProjectContainer(project = {}) {
         } else {
             thumbImg.src = thumbPath;
         }
+    } else if (thumbImg) {
+        thumbImg.parentElement.replaceChildren();
     }
 
     container.querySelector('.project-title').textContent = project.title || "";
@@ -50,7 +52,12 @@ function renderProjectContainer(project = {}) {
     container.querySelector('.project-desc').textContent = project.shortDescription || "";
 
     const link = container.querySelector('.view-more-link');
-    if (link) {
+    if (link && project.requestActionType === "status") {
+        const status = document.createElement('span');
+        status.className = 'project-status';
+        status.textContent = project.requestActionText;
+        link.replaceWith(status);
+    } else if (link) {
         // New flexible logic: use requestActionText and requestActionType if present
         const actionText = project.requestActionText || (project.requestAction ? "[Visit Site]" : "[Read More]");
         const actionType = project.requestActionType || (project.requestAction ? (project.requestAction.startsWith("mailto:") ? "mailto" : (project.requestAction.startsWith("http://") || project.requestAction.startsWith("https://")) ? "external" : "internal") : "internal");
